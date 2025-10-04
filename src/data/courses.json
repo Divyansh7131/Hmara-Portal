@@ -1,0 +1,179 @@
+[
+  {
+    "id": 1,
+    "title": "Data Structures & Algorithms (DSA)",
+    "short": "Core DSA course covering arrays, linked lists, trees, graphs and dynamic programming.",
+    "category": "DSA",
+    "thumbnail": "https://media.geeksforgeeks.org/img-practice/banner/dsa-online-thumbnail-old.png?v=1593109800",
+    "tags": [
+      "dsa",
+      "algorithms",
+      "placements"
+    ],
+    "videos": [
+      {
+        "title": "Introduction to DSA",
+        "youtubeId": "https://www.youtube.com/watch?v=5_5oE5lgrhw",
+        "duration": "31:42",
+        "description": "Overview of DSA, why it matters for interviews."
+      },
+      {
+        "title": "Arrays & Strings",
+        "youtubeId": "https://www.youtube.com/watch?v=p5TDnxAYAZY&list=PLu0W_9lII9ahIappRPN0MCAgtOu3lQjQi&index=9",
+        "duration": "28:44",
+        "description": "Working with arrays and strings, common problems."
+      },
+      {
+        "title": "Linked Lists",
+        "youtubeId": "https://www.youtube.com/watch?v=TWMCMvfEAv4&list=PLu0W_9lII9ahIappRPN0MCAgtOu3lQjQi&index=13",
+        "duration": "25:01",
+        "description": "Singly and doubly linked lists."
+      },
+      {
+        "title": "Trees & Graphs",
+        "youtubeId": "https://www.youtube.com/watch?v=oI0QhFzBSRo&list=PLu0W_9lII9ahIappRPN0MCAgtOu3lQjQi&index=61",
+        "duration": "35:20",
+        "description": "Basic tree and graph traversal algorithms."
+      },
+      {
+        "title": "Dynamic Programming Basics",
+        "youtubeId": "https://www.youtube.com/watch?v=_kio3U6CV2c",
+        "duration": "1:05:11",
+        "description": "DP concepts and common patterns."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Web Development with React",
+    "short": "Build modern web apps using React, hooks and routing. Mini project included.",
+    "category": "Web Development",
+    "thumbnail": "https://img.freepik.com/premium-vector/frontend-development-web-banner-concept-website-interface-improvement-illustration_277904-4428.jpg?w=2000",
+    "tags": [
+      "react",
+      "frontend",
+      "javascript"
+    ],
+    "videos": [
+      {
+        "title": "Intro to React",
+        "youtubeId": "Ke90Tje7VS0",
+        "duration": "18:12",
+        "description": "React fundamentals and JSX."
+      },
+      {
+        "title": "Components & Props",
+        "youtubeId": "sBws8MSXN7A",
+        "duration": "25:00",
+        "description": "Functional components and props."
+      },
+      {
+        "title": "State & Hooks",
+        "youtubeId": "dpw9EHDh2bM",
+        "duration": "32:45",
+        "description": "useState, useEffect and custom hooks."
+      },
+      {
+        "title": "React Router",
+        "youtubeId": "https://www.youtube.com/watch?v=VJov5QWEKE4",
+        "duration": "1:04:34",
+        "description": "SPA routing with react-router."
+      },
+      {
+        "title": "Mini Project",
+        "youtubeId": "https://www.youtube.com/watch?v=TTx7Y3a7EmA",
+        "duration": "4:12:09",
+        "description": "Build a small project using React."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Database Management Systems (DBMS)",
+    "short": "Basics of relational databases, SQL, normalization and transactions.",
+    "category": "Databases",
+    "thumbnail": "https://static.vecteezy.com/system/resources/previews/003/297/730/original/dbms-database-management-system-concept-with-icon-set-free-vector.jpg",
+    "tags": [
+      "dbms",
+      "sql",
+      "database"
+    ],
+    "videos": [
+      {
+        "title": "Intro to Databases",
+        "youtubeId": "HXV3zeQKqGY",
+        "duration": "15:00",
+        "description": "Why databases and types."
+      },
+      {
+        "title": "ER Diagrams",
+        "youtubeId": "https://www.youtube.com/watch?v=VW1LBm842jI",
+        "duration": "20:31",
+        "description": "Designing ER models."
+      },
+      {
+        "title": "SQL Basics",
+        "youtubeId": "7S_tz1z_5bA",
+        "duration": "35:00",
+        "description": "SELECT, JOINs, aggregation."
+      },
+      {
+        "title": "Normalization",
+        "youtubeId": "https://www.youtube.com/watch?v=9qQA0vl8Tds",
+        "duration": "29:00",
+        "description": "Normal forms and design."
+      },
+      {
+        "title": "Transactions & Indexing",
+        "youtubeId": "https://www.youtube.com/watch?v=-GS0OxFJsYQ",
+        "duration": "10:00",
+        "description": "ACID properties and indexes."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Computer Networks (CN)",
+    "short": "Fundamentals of networking, protocols, and practical concepts for interviews.",
+    "category": "Core CS",
+    "thumbnail": "https://thumbs.dreamstime.com/z/global-computer-network-internet-communication-d-render-computer-network-isolated-white-background-network-connection-internet-135330436.jpg",
+    "tags": [
+      "networks",
+      "cn"
+    ],
+    "videos": [
+      {
+        "title": "Networking Basics",
+        "youtubeId": "https://www.youtube.com/watch?v=q3Z3Qa1UNBA&t=149s",
+        "duration": "6:18:25",
+        "description": "Coverd all topics of computer network.This courese is very useful for interview and semester exams point of view."
+      }
+      
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Artificial Intelligence (AI)",
+    "short": "Overview of AI concepts, search algorithms and basic applications.",
+    "category": "AI/ML",
+    "thumbnail": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/artificial-intelligence-ai-thumbnail-youtub-design-template-421b67d8b6af3c87441e59377a31cf7e_screen.jpg?ts=1681703863",
+    "tags": [
+      "ai",
+      "ml"
+    ],
+    "videos": [
+      {
+        "title": "AI crash course",
+        "youtubeId": "https://www.youtube.com/watch?v=9tbaiFIm0HU",
+        "duration": "11:30:09",
+        "description": "This course covers all the basics to advance concepts of Artificial Intelligence."
+      },
+      {
+        "title": "Intro to ML",
+        "youtubeId": "GwIo3gDZCVQ",
+        "duration": "9:38:32",
+        "description": "Machine learning basics."
+      }
+    ]
+  }
+]

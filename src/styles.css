@@ -1,0 +1,8 @@
+body { background:#f4f7fb; }
+.hero { background: linear-gradient(90deg,#0d6efd,#198754); padding-top:4rem; padding-bottom:4rem;}
+.hero h1, .hero p { color: #fff; }
+.card { border: none; }
+.card-img-top { height:160px; object-fit:cover; }
+.list-group-item.active { background:#0d6efd; border-color:#0d6efd; }
+.shadow-sm { box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075); }
+@media (max-width:575px){ .hero { padding:2rem; } .card-img-top{height:140px;} }
